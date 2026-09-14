@@ -13,6 +13,6 @@ export default function lissajous(
 		0.5
 	);
 
-	let pen = new Pintograph.Pen(vOscillator.mountPoint, context, '#000');
+	let pen = new Pintograph.StandardPen(vOscillator.mountPoint, context, '#000');
 	scene.registerPen(pen);
 }

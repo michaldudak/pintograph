@@ -22,12 +22,13 @@
   "homepage": "https://github.com/michaldudak/pintograph#readme",
   "scripts": {
     "build": "rimraf ./dist && tsc -p tsconfig.json",
-    "build:docs": "vite build docs",
+    "build:docs": "pnpm typecheck:docs && vite build docs",
     "preview": "vite preview docs",
     "dev": "vite docs",
     "prettier": "prettier --write .",
     "lint": "oxlint . && prettier --check .",
-    "publint": "publint ."
+    "publint": "publint .",
+    "typecheck:docs": "tsc -p docs/tsconfig.json"
   },
   "files": [
     "dist",

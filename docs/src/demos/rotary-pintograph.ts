@@ -18,6 +18,6 @@ export default function rotaryPintograph(
 		flip: true,
 	});
 
-	let pen = new Pintograph.Pen(arm.mountPoint, context, '#000');
+	let pen = new Pintograph.StandardPen(arm.mountPoint, context, '#000');
 	scene.registerPen(pen);
 }
