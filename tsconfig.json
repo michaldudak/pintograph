@@ -5,6 +5,7 @@
 		"moduleResolution": "nodenext",
 		"moduleDetection": "force",
 
+		"rootDir": "./src",
 		"outDir": "./dist",
 		"sourceMap": true,
 		"lib": ["DOM", "ES2022"],
