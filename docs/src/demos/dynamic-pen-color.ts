@@ -29,7 +29,7 @@ export default function dynamicPenColor(
 		flip: true,
 	});
 
-	let pen = new Pintograph.Pen(
+	let pen = new Pintograph.StandardPen(
 		arm.mountPoint,
 		context,
 		(t) => `hsl(${(t * 4) % 360}, 80%, 60%)`

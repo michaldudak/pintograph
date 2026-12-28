@@ -32,6 +32,6 @@ export default function multiWheelPintograph(
 		flip: false,
 	});
 
-	let pen = new Pintograph.Pen(a123.mountPoint2, context, '#000');
+	let pen = new Pintograph.StandardPen(a123.mountPoint2, context, '#000');
 	scene.registerPen(pen);
 }

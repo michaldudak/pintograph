@@ -51,12 +51,8 @@ export async function loadDemo(
 	toggleButton.addEventListener('click', () => {
 		if (scene.isRunning) {
 			scene.stop();
-			toggleButton.innerText = 'Start';
-			stepButton.disabled = false;
 		} else {
 			scene.run();
-			toggleButton.innerText = 'Stop';
-			stepButton.disabled = true;
 		}
 	});
 
@@ -65,6 +61,15 @@ export async function loadDemo(
 	stepButton.addEventListener('click', () => {
 		scene.step();
 	});
+
+	scene.onStart = () => {
+		toggleButton.innerText = 'Stop';
+		stepButton.disabled = true;
+	};
+	scene.onStop = () => {
+		toggleButton.innerText = 'Start';
+		stepButton.disabled = false;
+	};
 
 	let resetButton = document.createElement('button');
 	resetButton.innerText = 'Reset';
